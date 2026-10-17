@@ -1,20 +1,19 @@
 package org.tiqian.markdown.compose
 
-import org.tiqian.markdown.*
-
 import androidx.test.core.app.ApplicationProvider
 import androidx.test.ext.junit.runners.AndroidJUnit4
 import org.junit.Test
 import org.junit.runner.RunWith
+import org.tiqian.markdown.*
 import org.tiqian.math.core.MathFontWeight
 import org.tiqian.math.core.MathTextOrigin
 import org.tiqian.math.core.SourceRange
+import org.tiqian.math.font.MathTextRunProviderResult
+import org.tiqian.math.font.MathTextRunRequest
 import org.tiqian.math.font.android.AndroidMathFontFamily
 import org.tiqian.math.font.android.androidFormulaCapabilityEngine
 import org.tiqian.math.layout.MathFormulaCapabilityResult
 import org.tiqian.math.layout.MathLayoutOptions
-import org.tiqian.math.font.MathTextRunProviderResult
-import org.tiqian.math.font.MathTextRunRequest
 import org.tiqian.shaping.android.createAndroidTextShaper
 import kotlin.test.assertEquals
 import kotlin.test.assertIs
