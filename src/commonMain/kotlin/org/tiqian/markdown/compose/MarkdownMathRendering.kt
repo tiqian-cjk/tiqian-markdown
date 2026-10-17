@@ -1,9 +1,5 @@
 package org.tiqian.markdown.compose
 
-import org.tiqian.markdown.MarkdownMathBlock
-import org.tiqian.markdown.MarkdownTextMark
-import org.tiqian.markdown.MarkdownTextRange
-
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
 import androidx.compose.foundation.layout.fillMaxWidth
@@ -12,11 +8,11 @@ import androidx.compose.foundation.shape.RoundedCornerShape
 import androidx.compose.foundation.text.BasicText
 import androidx.compose.runtime.Composable
 import androidx.compose.runtime.LaunchedEffect
-import androidx.compose.runtime.staticCompositionLocalOf
 import androidx.compose.runtime.getValue
 import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
 import androidx.compose.runtime.setValue
+import androidx.compose.runtime.staticCompositionLocalOf
 import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
@@ -35,11 +31,14 @@ import androidx.compose.ui.unit.sp
 import org.jetbrains.compose.resources.FontResource
 import org.jetbrains.compose.resources.getFontResourceBytes
 import org.jetbrains.compose.resources.getSystemResourceEnvironment
+import org.tiqian.markdown.MarkdownMathBlock
+import org.tiqian.markdown.MarkdownTextMark
+import org.tiqian.markdown.MarkdownTextRange
 import org.tiqian.math.compose.TiqianMath
 import org.tiqian.math.compose.TiqianMathFormula
 import org.tiqian.math.compose.TiqianMathFormulaCanvas
-import org.tiqian.math.compose.TiqianMathLogicalFragmentCanvas
 import org.tiqian.math.compose.TiqianMathFormulaPreparer
+import org.tiqian.math.compose.TiqianMathLogicalFragmentCanvas
 import org.tiqian.math.compose.createTiqianMathFormulaPreparer
 import org.tiqian.math.compose.rememberLeteMathFontFace
 import org.tiqian.math.compose.rememberMathFontFace
@@ -49,9 +48,9 @@ import org.tiqian.math.core.MathAtomClass
 import org.tiqian.math.core.MathBreakKind
 import org.tiqian.math.core.MathInlineFragment
 import org.tiqian.math.core.MathMode
-import org.tiqian.math.layout.MathAuthorColorAdapter
 import org.tiqian.math.font.MathReplayableFontFace
 import org.tiqian.math.font.MathTextRunProvider
+import org.tiqian.math.layout.MathAuthorColorAdapter
 
 /** Library-owned math-font selection. The concrete formula engine stays an implementation detail. */
 sealed interface MarkdownMathFont {

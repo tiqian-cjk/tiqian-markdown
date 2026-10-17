@@ -10,30 +10,30 @@ import androidx.compose.ui.text.TextStyle
 import androidx.compose.ui.text.font.GenericFontFamily
 import org.tiqian.core.Rect
 import org.tiqian.core.TextRange
-import org.tiqian.core.TextStyle as TiqianTextStyle
 import org.tiqian.font.FontCandidate
 import org.tiqian.font.FontDecision
 import org.tiqian.font.FontRole
 import org.tiqian.math.core.*
-import org.tiqian.math.font.android.AndroidMathFontFace
-import org.tiqian.math.font.android.AndroidReplayCatalog
-import org.tiqian.math.font.android.AndroidReplayFace
-import org.tiqian.math.layout.*
-import org.tiqian.shaping.ShapingInput
-import org.tiqian.shaping.TextShaper
-import org.tiqian.shaping.android.createAndroidTextShaper
-import org.tiqian.shaping.android.AndroidTypefaceResolver
-import org.tiqian.shaping.android.SystemAndroidTypefaceResolver
-import org.tiqian.shaping.android.requiresHanShapingContext
-import java.util.Locale
-import kotlin.math.max
 import org.tiqian.math.font.MathGlyphBoundsSource
 import org.tiqian.math.font.MathTextRunProvider
 import org.tiqian.math.font.MathTextRunProviderResult
 import org.tiqian.math.font.MathTextRunRequest
 import org.tiqian.math.font.MeasuredMathGlyph
 import org.tiqian.math.font.MeasuredMathRun
+import org.tiqian.math.font.android.AndroidMathFontFace
+import org.tiqian.math.font.android.AndroidReplayCatalog
+import org.tiqian.math.font.android.AndroidReplayFace
 import org.tiqian.math.font.restrictedStandaloneTextCapabilityIssue
+import org.tiqian.math.layout.*
+import org.tiqian.shaping.ShapingInput
+import org.tiqian.shaping.TextShaper
+import org.tiqian.shaping.android.AndroidTypefaceResolver
+import org.tiqian.shaping.android.SystemAndroidTypefaceResolver
+import org.tiqian.shaping.android.createAndroidTextShaper
+import org.tiqian.shaping.android.requiresHanShapingContext
+import java.util.Locale
+import kotlin.math.max
+import org.tiqian.core.TextStyle as TiqianTextStyle
 
 @Composable
 internal actual fun rememberMarkdownMathTextRunProvider(hostTextStyle: TextStyle): MathTextRunProvider {
