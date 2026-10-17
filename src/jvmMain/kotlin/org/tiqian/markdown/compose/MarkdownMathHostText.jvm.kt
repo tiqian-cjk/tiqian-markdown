@@ -31,13 +31,13 @@ import org.tiqian.math.core.SourceRange
 import org.tiqian.math.font.skia.SkiaMathFontFace
 import org.tiqian.math.font.skia.SkiaReplayCatalog
 import org.tiqian.math.font.skia.SkiaReplayFace
-import org.tiqian.math.layout.MathGlyphBoundsSource
-import org.tiqian.math.layout.MathTextRunProvider
-import org.tiqian.math.layout.MathTextRunProviderResult
-import org.tiqian.math.layout.MathTextRunRequest
-import org.tiqian.math.layout.MeasuredMathGlyph
-import org.tiqian.math.layout.MeasuredMathRun
-import org.tiqian.math.layout.restrictedStandaloneTextCapabilityIssue
+import org.tiqian.math.font.MathGlyphBoundsSource
+import org.tiqian.math.font.MathTextRunProvider
+import org.tiqian.math.font.MathTextRunProviderResult
+import org.tiqian.math.font.MathTextRunRequest
+import org.tiqian.math.font.MeasuredMathGlyph
+import org.tiqian.math.font.MeasuredMathRun
+import org.tiqian.math.font.restrictedStandaloneTextCapabilityIssue
 import org.tiqian.shaping.skia.SkiaSystemTypefaces
 import kotlin.math.max
 

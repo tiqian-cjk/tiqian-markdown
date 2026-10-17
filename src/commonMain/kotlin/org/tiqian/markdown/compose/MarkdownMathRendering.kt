@@ -50,8 +50,8 @@ import org.tiqian.math.core.MathBreakKind
 import org.tiqian.math.core.MathInlineFragment
 import org.tiqian.math.core.MathMode
 import org.tiqian.math.layout.MathAuthorColorAdapter
-import org.tiqian.math.layout.MathComposeFontFace
-import org.tiqian.math.layout.MathTextRunProvider
+import org.tiqian.math.font.MathReplayableFontFace
+import org.tiqian.math.font.MathTextRunProvider
 
 /** Library-owned math-font selection. The concrete formula engine stays an implementation detail. */
 sealed interface MarkdownMathFont {
@@ -119,7 +119,7 @@ data class MarkdownInlineMetrics(
 internal data class MarkdownMathRuntime(
     val font: MarkdownMathFont,
     val hostFontFamily: FontFamily?,
-    val fontFace: MathComposeFontFace,
+    val fontFace: MathReplayableFontFace,
     val textRunProvider: MathTextRunProvider,
     val formulaPreparer: TiqianMathFormulaPreparer,
 )
@@ -483,7 +483,7 @@ private fun Modifier.displayMathScrollViewportOutset(outset: Dp): Modifier = if 
 }
 
 @Composable
-internal fun rememberMarkdownMathFontFace(font: MarkdownMathFont): MathComposeFontFace = when (font) {
+internal fun rememberMarkdownMathFontFace(font: MarkdownMathFont): MathReplayableFontFace = when (font) {
     MarkdownMathFont.LeteSansMath ->
         rememberLeteMathFontFace()
     is MarkdownMathFont.Packaged -> rememberPackagedMathFontFamily(font.familyId)
@@ -500,7 +500,7 @@ internal fun rememberMarkdownMathFontFace(font: MarkdownMathFont): MathComposeFo
  * sides the same immutable font contract on every composition.
  */
 @Composable
-private fun rememberResolvedMarkdownMathResource(resource: FontResource): MathComposeFontFace {
+private fun rememberResolvedMarkdownMathResource(resource: FontResource): MathReplayableFontFace {
     var resolved by remember(resource) { mutableStateOf<ByteArray?>(null) }
     LaunchedEffect(resource) {
         val bytes = getFontResourceBytes(getSystemResourceEnvironment(), resource)

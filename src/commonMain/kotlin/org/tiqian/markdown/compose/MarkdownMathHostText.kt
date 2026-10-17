@@ -7,7 +7,7 @@ import org.tiqian.core.TextRange
 import org.tiqian.font.CjkFontRoleClassifier
 import org.tiqian.font.FontRole
 import org.tiqian.font.FontRoleContext
-import org.tiqian.math.layout.MathTextRunProvider
+import org.tiqian.math.font.MathTextRunProvider
 
 /** The formula text commands inherit the same Simplified-Chinese host context as prose. */
 internal const val MarkdownMathTextLocale = "zh-Hans"
