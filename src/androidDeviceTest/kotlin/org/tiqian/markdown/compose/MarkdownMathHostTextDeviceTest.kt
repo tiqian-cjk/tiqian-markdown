@@ -13,8 +13,8 @@ import org.tiqian.math.font.android.AndroidMathFontFamily
 import org.tiqian.math.font.android.androidFormulaCapabilityEngine
 import org.tiqian.math.layout.MathFormulaCapabilityResult
 import org.tiqian.math.layout.MathLayoutOptions
-import org.tiqian.math.layout.MathTextRunProviderResult
-import org.tiqian.math.layout.MathTextRunRequest
+import org.tiqian.math.font.MathTextRunProviderResult
+import org.tiqian.math.font.MathTextRunRequest
 import org.tiqian.shaping.android.createAndroidTextShaper
 import kotlin.test.assertEquals
 import kotlin.test.assertIs

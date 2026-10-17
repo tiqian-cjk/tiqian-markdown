@@ -27,6 +27,13 @@ import org.tiqian.shaping.android.SystemAndroidTypefaceResolver
 import org.tiqian.shaping.android.requiresHanShapingContext
 import java.util.Locale
 import kotlin.math.max
+import org.tiqian.math.font.MathGlyphBoundsSource
+import org.tiqian.math.font.MathTextRunProvider
+import org.tiqian.math.font.MathTextRunProviderResult
+import org.tiqian.math.font.MathTextRunRequest
+import org.tiqian.math.font.MeasuredMathGlyph
+import org.tiqian.math.font.MeasuredMathRun
+import org.tiqian.math.font.restrictedStandaloneTextCapabilityIssue
 
 @Composable
 internal actual fun rememberMarkdownMathTextRunProvider(hostTextStyle: TextStyle): MathTextRunProvider {
